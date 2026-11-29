@@ -8,7 +8,7 @@
       "id": "option-1",
       "text": "It was the first universal United Nations treaty to establish legally binding human rights protections for persons with disabilities in the Americas.",
       "shortLabel": "First global UN disability treaty",
-      "rationale": "The UN Convention on the Rights of Persons with Disabilities (CRPD), adopted in 2006, was the first universal global treaty; the 1999 Inter-American Convention was an earlier regional treaty adopted by the OAS."
+      "rationale": "The UN Convention on the Rights of Persons with Disabilities (CRPD), adopted in 2006, was the first universal global treaty. The 1999 Inter-American Convention was an earlier regional treaty adopted by the OAS."
     },
     {
       "id": "option-2",
@@ -20,7 +20,7 @@
       "id": "option-3",
       "text": "It was the first international instrument to establish non-binding benchmark guidelines for disability policy and social inclusion in the Americas.",
       "shortLabel": "First non-binding global policy guidelines",
-      "rationale": "The 1993 UN Standard Rules on the Equalization of Opportunities established non-binding global benchmarks; the 1999 Inter-American Convention was a legally binding regional treaty."
+      "rationale": "The 1993 UN Standard Rules on the Equalization of Opportunities established non-binding global benchmarks. The 1999 Inter-American Convention was a legally binding regional treaty."
     },
     {
       "id": "option-4",
@@ -47,6 +47,6 @@
   "provenance": "llm_assisted",
   "author": "Oxypteros",
   "reviewer": "Oxypteros",
-  "reviewedAt": "2026-11-28",
-  "sourceCheckedAt": "2026-11-28"
+  "reviewedAt": "2026-11-29",
+  "sourceCheckedAt": "2026-11-29"
 }

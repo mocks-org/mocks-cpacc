@@ -8,7 +8,7 @@
       "id": "option-1",
       "text": "It applies primarily to private-sector e-commerce platforms and banking services rather than public sector bodies.",
       "shortLabel": "Applies primarily to private-sector services",
-      "rationale": "The Web Accessibility Directive applies to the websites and mobile apps of public sector bodies; private-sector products and services such as e-commerce and banking are covered by the complementary European Accessibility Act."
+      "rationale": "The Web Accessibility Directive applies to the websites and mobile apps of public sector bodies. Private-sector products and services such as e-commerce and banking are covered by the complementary European Accessibility Act."
     },
     {
       "id": "option-2",
@@ -42,9 +42,9 @@
   "difficulty": 3,
   "tags": ["regional-legislation", "web-accessibility-directive", "en-301-549"],
   "status": "published",
-  "provenance": "authored",
+  "provenance": "llm_assisted",
   "author": "Oxypteros",
   "reviewer": "Oxypteros",
-  "reviewedAt": "2026-11-24",
-  "sourceCheckedAt": "2026-11-24"
+  "reviewedAt": "2026-11-29",
+  "sourceCheckedAt": "2026-11-29"
 }
