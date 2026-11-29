@@ -26,7 +26,7 @@
       "id": "option-4",
       "text": "It gives employers the authority to decide which impairments qualify for benefits.",
       "shortLabel": "Gives employers benefit authority",
-      "rationale": "The model is used by policymakers to determine and assess disability benefits; it does not give employers that authority."
+      "rationale": "The model is used by policymakers to determine and assess disability benefits. It does not give employers that authority."
     }
   ],
   "correctOptionId": "option-1",
@@ -47,6 +47,6 @@
   "provenance": "llm_assisted",
   "author": "Oxypteros",
   "reviewer": "Oxypteros",
-  "reviewedAt": "2026-11-24",
-  "sourceCheckedAt": "2026-11-21"
+  "reviewedAt": "2026-11-29",
+  "sourceCheckedAt": "2026-11-29"
 }

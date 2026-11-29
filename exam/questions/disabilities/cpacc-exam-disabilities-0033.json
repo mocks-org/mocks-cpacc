@@ -14,7 +14,7 @@
       "id": "option-2",
       "text": "Users rely on spellcheck and predictive text, which timers disable them on timeout.",
       "shortLabel": "Disables spellcheck and predictive text",
-      "rationale": "Session timers track inactivity; they do not disable browser spellcheck or predictive text tools."
+      "rationale": "Session timers track inactivity. They do not disable browser spellcheck or predictive text tools."
     },
     {
       "id": "option-3",
@@ -45,6 +45,6 @@
   "provenance": "authored",
   "author": "Oxypteros",
   "reviewer": "Oxypteros",
-  "reviewedAt": "2026-11-28",
-  "sourceCheckedAt": "2026-11-28"
+  "reviewedAt": "2026-11-29",
+  "sourceCheckedAt": "2026-11-29"
 }

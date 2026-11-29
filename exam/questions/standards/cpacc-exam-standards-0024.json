@@ -20,13 +20,13 @@
       "id": "option-3",
       "text": "Bronze, Silver, and Gold",
       "shortLabel": "Bronze, Silver, and Gold",
-      "rationale": "Bronze, Silver, and Gold are not WCAG conformance levels; WCAG 2.2 categorizes all testable success criteria under Levels A, AA, and AAA."
+      "rationale": "Bronze, Silver, and Gold are not WCAG conformance levels. WCAG 2.2 categorizes all testable success criteria under Levels A, AA, and AAA."
     },
     {
       "id": "option-4",
       "text": "Basic, Standard, and Full",
       "shortLabel": "Basic, Standard, and Full",
-      "rationale": "WCAG 2.2 does not classify conformance using labels such as Basic, Standard, or Full; it defines conformance through Levels A, AA, and AAA."
+      "rationale": "WCAG 2.2 does not classify conformance using labels such as Basic, Standard, or Full. It defines conformance through Levels A, AA, and AAA."
     }
   ],
   "correctOptionId": "option-1",
@@ -45,6 +45,6 @@
   "provenance": "llm_assisted",
   "author": "Oxypteros",
   "reviewer": "Oxypteros",
-  "reviewedAt": "2026-11-24",
-  "sourceCheckedAt": "2026-11-24"
+  "reviewedAt": "2026-11-29",
+  "sourceCheckedAt": "2026-11-29"
 }

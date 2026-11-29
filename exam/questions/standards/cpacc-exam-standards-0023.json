@@ -42,9 +42,9 @@
   "difficulty": 5,
   "tags": ["international-conventions", "un-crpd", "optional-protocol"],
   "status": "published",
-  "provenance": "authored",
+  "provenance": "llm_assisted",
   "author": "Oxypteros",
   "reviewer": "Oxypteros",
-  "reviewedAt": "2026-11-24",
-  "sourceCheckedAt": "2026-11-24"
+  "reviewedAt": "2026-11-29",
+  "sourceCheckedAt": "2026-11-29"
 }

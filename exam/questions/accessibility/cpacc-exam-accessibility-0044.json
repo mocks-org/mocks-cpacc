@@ -26,7 +26,7 @@
       "id": "option-4",
       "text": "Portable, Organized, Uniform, and Readable",
       "shortLabel": "Portable, Organized, Uniform, Readable",
-      "rationale": "Readable is a WCAG guideline under the Understandable principle, not a top-level principle; Portable, Organized, and Uniform are not official WCAG principles."
+      "rationale": "Readable is a WCAG guideline under the Understandable principle, not a top-level principle. Portable, Organized, and Uniform are not official WCAG principles."
     }
   ],
   "correctOptionId": "option-1",
@@ -39,12 +39,12 @@
     }
   ],
   "images": [],
-  "difficulty": 1,
+  "difficulty": 2,
   "tags": ["accessibility-principles", "wcag", "pour"],
   "status": "published",
   "provenance": "llm_assisted",
   "author": "Oxypteros",
   "reviewer": "Oxypteros",
-  "reviewedAt": "2026-11-24",
-  "sourceCheckedAt": "2026-11-24"
+  "reviewedAt": "2026-11-29",
+  "sourceCheckedAt": "2026-11-29"
 }

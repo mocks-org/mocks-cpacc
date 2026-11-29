@@ -8,7 +8,7 @@
       "id": "option-1",
       "text": "Validating published student-facing course pages against WCAG, while exempting internal instructor editing interfaces from accessibility requirements.",
       "shortLabel": "Validates output only, exempts editor",
-      "rationale": "ATAG 2.0 does not exempt editing interfaces; Part A specifically requires the authoring tool user interface itself to be accessible so instructors with disabilities can create and manage content."
+      "rationale": "ATAG 2.0 does not exempt editing interfaces. Part A specifically requires the authoring tool user interface itself to be accessible so instructors with disabilities can create and manage content."
     },
     {
       "id": "option-2",
@@ -26,7 +26,7 @@
       "id": "option-4",
       "text": "Replacing WCAG conformance criteria on published course content, and shifting responsibility for content accessibility to end-user assistive technologies.",
       "shortLabel": "Replaces WCAG via assistive technologies",
-      "rationale": "ATAG 2.0 complements rather than replaces WCAG; it explicitly references WCAG when setting requirements for web-based authoring interfaces and helping authors produce accessible content."
+      "rationale": "ATAG 2.0 complements rather than replaces WCAG. It explicitly references WCAG when setting requirements for web-based authoring interfaces and helping authors produce accessible content."
     }
   ],
   "correctOptionId": "option-2",
@@ -42,9 +42,9 @@
   "difficulty": 3,
   "tags": ["ict-standards", "atag", "w3c"],
   "status": "published",
-  "provenance": "authored",
+  "provenance": "llm_assisted",
   "author": "Oxypteros",
   "reviewer": "Oxypteros",
-  "reviewedAt": "2026-11-24",
-  "sourceCheckedAt": "2026-11-24"
+  "reviewedAt": "2026-11-29",
+  "sourceCheckedAt": "2026-11-29"
 }

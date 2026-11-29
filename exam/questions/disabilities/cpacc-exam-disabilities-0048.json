@@ -26,7 +26,7 @@
       "id": "option-4",
       "text": "Sign languages lack a widely used written form, so native signers cannot use visual word recognition when reading a written language.",
       "shortLabel": "No written form blocks visual word recognition",
-      "rationale": "Native signers can and do use visual and orthographic word recognition when reading; comprehension barriers stem from differing grammar and second-language syntax, not an inability to recognize written words."
+      "rationale": "Native signers can and do use visual and orthographic word recognition when reading. Comprehension barriers stem from differing grammar and second-language syntax, not an inability to recognize written words."
     }
   ],
   "correctOptionId": "option-3",
@@ -44,9 +44,9 @@
   "difficulty": 4,
   "tags": ["auditory-disabilities", "deafness", "communication"],
   "status": "published",
-  "provenance": "authored",
+  "provenance": "llm_assisted",
   "author": "Oxypteros",
   "reviewer": "Oxypteros",
-  "reviewedAt": "2026-11-24",
-  "sourceCheckedAt": "2026-11-21"
+  "reviewedAt": "2026-11-29",
+  "sourceCheckedAt": "2026-11-29"
 }

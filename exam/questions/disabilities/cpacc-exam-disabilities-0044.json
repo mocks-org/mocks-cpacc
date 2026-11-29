@@ -41,12 +41,12 @@
     }
   ],
   "images": [],
-  "difficulty": 1,
+  "difficulty": 2,
   "tags": ["theoretical-models", "social-identity-model"],
   "status": "published",
-  "provenance": "authored",
+  "provenance": "llm_assisted",
   "author": "Oxypteros",
   "reviewer": "Oxypteros",
-  "reviewedAt": "2026-11-24",
-  "sourceCheckedAt": "2026-11-21"
+  "reviewedAt": "2026-11-29",
+  "sourceCheckedAt": "2026-11-29"
 }
