@@ -2,7 +2,7 @@
   "id": "cpacc-exam-accessibility-0048",
   "module": "accessibility",
   "type": "single",
-  "stem": "A regional transit authority designs its new stations with step-free level boarding, visual and audio departure boards, and tactile paving from the outset, while also maintaining an on-request process to supply specialized personal assistance or individualized adjustments when a passenger's needs go beyond standard station features. Under the UN CRPD definitions of universal design and reasonable accommodation, which statement best evaluates this two-part approach?",
+  "stem": "A transit authority incorporates accessible features into all new stations but also provides individualized adjustments when a passenger's needs go beyond those features. How does this approach relate to the UN CRPD definitions of universal design and reasonable accommodation?",
   "options": [
     {
       "id": "option-1",
@@ -42,9 +42,9 @@
   "difficulty": 3,
   "tags": ["universal-design", "reasonable-accommodation", "un-crpd"],
   "status": "published",
-  "provenance": "authored",
+  "provenance": "llm_assisted",
   "author": "Oxypteros",
   "reviewer": "Oxypteros",
-  "reviewedAt": "2026-11-24",
-  "sourceCheckedAt": "2026-11-24"
+  "reviewedAt": "2026-11-29",
+  "sourceCheckedAt": "2026-11-29"
 }

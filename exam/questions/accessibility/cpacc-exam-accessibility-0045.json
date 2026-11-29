@@ -2,7 +2,7 @@
   "id": "cpacc-exam-accessibility-0045",
   "module": "accessibility",
   "type": "single",
-  "stem": "Under W3C WAI's Accessibility Principles (Perceivable, Operable, Understandable, and Robust), several requirements sit near the boundary between sensory presentation, user interaction, and comprehension. Which requirement falls under the Operable principle?",
+  "stem": "Under W3C WAI's Accessibility Principles, several requirements sit near the boundary between sensory presentation, user interaction, and comprehension. Which requirement falls under the Operable principle?",
   "options": [
     {
       "id": "option-1",
@@ -45,6 +45,6 @@
   "provenance": "authored",
   "author": "Oxypteros",
   "reviewer": "Oxypteros",
-  "reviewedAt": "2026-11-24",
-  "sourceCheckedAt": "2026-11-24"
+  "reviewedAt": "2026-11-29",
+  "sourceCheckedAt": "2026-11-29"
 }

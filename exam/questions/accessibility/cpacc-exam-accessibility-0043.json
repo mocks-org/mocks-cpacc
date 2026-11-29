@@ -8,13 +8,13 @@
       "id": "option-1",
       "text": "Prioritizing general usability heuristics over formal accessibility standards, because streamlined workflows naturally resolve assistive-technology barriers.",
       "shortLabel": "Prioritize usability over standards",
-      "rationale": "W3C WAI notes that usability processes and user involvement alone cannot cover the full diversity of disabilities, adaptive strategies, and assistive technologies; technical accessibility standards remain essential."
+      "rationale": "W3C WAI notes that usability processes and user involvement alone cannot cover the full diversity of disabilities, adaptive strategies, and assistive technologies, technical accessibility standards remain essential."
     },
     {
       "id": "option-2",
       "text": "Broadening accessibility standards to target socioeconomic barriers such as hardware cost, low bandwidth, and general computer literacy.",
       "shortLabel": "Expand standards to socioeconomic factors",
-      "rationale": "Broader factors such as hardware access, bandwidth, and literacy belong to inclusion (universal design / design for all); W3C WAI emphasizes keeping accessibility focused specifically on disability needs."
+      "rationale": "Broader factors such as hardware access, bandwidth, and literacy belong to inclusion (universal design / design for all), W3C WAI emphasizes keeping accessibility focused specifically on disability needs."
     },
     {
       "id": "option-3",
@@ -49,6 +49,6 @@
   "provenance": "llm_assisted",
   "author": "Oxypteros",
   "reviewer": "Oxypteros",
-  "reviewedAt": "2026-11-24",
-  "sourceCheckedAt": "2026-11-24"
+  "reviewedAt": "2026-11-29",
+  "sourceCheckedAt": "2026-11-29"
 }
