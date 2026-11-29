@@ -26,7 +26,7 @@
       "id": "option-4",
       "text": "It is a physical limitation that reduces stamina mainly through reduced blood flow to the muscles.",
       "shortLabel": "Reduced blood flow to muscles",
-      "rationale": "Reduced blood flow is not considered a key cause of muscle fatigue; the limitation arises from changes in force production during activity."
+      "rationale": "Reduced blood flow is not considered a key cause of muscle fatigue, the limitation arises from changes in force production during activity."
     }
   ],
   "correctOptionId": "option-2",
@@ -45,6 +45,6 @@
   "provenance": "authored",
   "author": "Oxypteros",
   "reviewer": "Oxypteros",
-  "reviewedAt": "2026-11-28",
-  "sourceCheckedAt": "2026-11-28"
+  "reviewedAt": "2026-11-29",
+  "sourceCheckedAt": "2026-11-29"
 }

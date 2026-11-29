@@ -8,7 +8,7 @@
       "id": "option-1",
       "text": "Individuals who have tritanopia.",
       "shortLabel": "Tritanopia",
-      "rationale": "Tritanopia is a blue-yellow color vision deficiency affecting blue and yellow discrimination; red and green remain distinguishable."
+      "rationale": "Tritanopia is a blue-yellow color vision deficiency affecting blue and yellow discrimination. Red and green remain distinguishable."
     },
     {
       "id": "option-2",
@@ -44,9 +44,9 @@
   "difficulty": 3,
   "tags": ["visual-disabilities", "color-vision-deficiency"],
   "status": "published",
-  "provenance": "authored",
+  "provenance": "llm_assisted",
   "author": "Oxypteros",
   "reviewer": "Oxypteros",
-  "reviewedAt": "2026-11-24",
-  "sourceCheckedAt": "2026-11-21"
+  "reviewedAt": "2026-11-29",
+  "sourceCheckedAt": "2026-11-29"
 }

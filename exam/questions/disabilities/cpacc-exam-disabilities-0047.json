@@ -26,7 +26,7 @@
       "id": "option-4",
       "text": "Automated alt text descriptions for charts and images embedded in the documents",
       "shortLabel": "Automated alt text for charts and images",
-      "rationale": "Alt text describes non-text content for non-visual access; it does not enlarge or increase the contrast of the body text."
+      "rationale": "Alt text describes non-text content for non-visual access. It does not enlarge or increase the contrast of the body text."
     }
   ],
   "correctOptionId": "option-1",
@@ -47,6 +47,6 @@
   "provenance": "llm_assisted",
   "author": "Oxypteros",
   "reviewer": "Oxypteros",
-  "reviewedAt": "2026-11-24",
-  "sourceCheckedAt": "2026-11-21"
+  "reviewedAt": "2026-11-29",
+  "sourceCheckedAt": "2026-11-29"
 }

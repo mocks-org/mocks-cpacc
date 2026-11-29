@@ -8,7 +8,7 @@
       "id": "option-1",
       "text": "To help deaf students compensate for hearing loss so they can follow recorded lectures.",
       "shortLabel": "Compensate for hearing loss",
-      "rationale": "Compensating for a sensory deficit is the medical model's approach, which treats the impairment as the problem; the social model locates the barrier in the lecture format."
+      "rationale": "Compensating for a sensory deficit is the medical model's approach, which treats the impairment as the problem. The social model locates the barrier in the lecture format."
     },
     {
       "id": "option-2",
@@ -44,9 +44,9 @@
   "difficulty": 3,
   "tags": ["theoretical-models", "social-model"],
   "status": "published",
-  "provenance": "authored",
+  "provenance": "llm_assisted",
   "author": "Oxypteros",
   "reviewer": "Oxypteros",
-  "reviewedAt": "2026-11-24",
-  "sourceCheckedAt": "2026-11-21"
+  "reviewedAt": "2026-11-29",
+  "sourceCheckedAt": "2026-11-29"
 }
