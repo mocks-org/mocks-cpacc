@@ -34,7 +34,7 @@
   "references": [
     {
       "kind": "web",
-      "title": "W3C WAI — Understanding Success Criterion 1.4.3: Contrast (Minimum)",
+      "title": "W3C WAI - Understanding Success Criterion 1.4.3: Contrast (Minimum)",
       "url": "https://www.w3.org/WAI/WCAG22/Understanding/contrast-minimum.html"
     }
   ],
@@ -45,6 +45,6 @@
   "provenance": "authored",
   "author": "Oxypteros",
   "reviewer": "Oxypteros",
-  "reviewedAt": "2026-11-27",
-  "sourceCheckedAt": "2026-11-27"
+  "reviewedAt": "2026-12-09",
+  "sourceCheckedAt": "2026-12-09"
 }

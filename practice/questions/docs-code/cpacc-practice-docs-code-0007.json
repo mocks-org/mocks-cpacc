@@ -8,19 +8,19 @@
       "id": "option-1",
       "text": "Use `aria-describedby` to associate the input with the error.",
       "shortLabel": "Described by the error",
-      "rationale": "aria-describedby points to the error text, so the field's description includes the message when it receives focus."
+      "rationale": "`aria-describedby` points to the error text, so the field's description includes the message when it receives focus."
     },
     {
       "id": "option-2",
       "text": "Use `title` on the input to repeat the visible error message.",
       "shortLabel": "Title attribute",
-      "rationale": "A title may be exposed as a description, but it is not tied to the visible error and support is inconsistent."
+      "rationale": "A `title` may be exposed as a description, but it is not tied to the visible error and support is inconsistent."
     },
     {
       "id": "option-3",
       "text": "Use `placeholder` on the input to repeat the visible error message.",
       "shortLabel": "Placeholder only",
-      "rationale": "A placeholder is not an error message and disappears once the user starts typing."
+      "rationale": "A `placeholder` is not an error message and disappears once the user starts typing."
     },
     {
       "id": "option-4",
@@ -34,7 +34,7 @@
   "references": [
     {
       "kind": "web",
-      "title": "W3C WAI — Forms Tutorial: User Notifications",
+      "title": "W3C WAI - Forms Tutorial: User Notifications",
       "url": "https://www.w3.org/WAI/tutorials/forms/notifications/"
     }
   ],
@@ -45,6 +45,6 @@
   "provenance": "authored",
   "author": "Oxypteros",
   "reviewer": "Oxypteros",
-  "reviewedAt": "2026-11-27",
-  "sourceCheckedAt": "2026-11-27"
+  "reviewedAt": "2026-12-09",
+  "sourceCheckedAt": "2026-12-09"
 }

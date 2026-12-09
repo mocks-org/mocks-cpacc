@@ -12,25 +12,25 @@
     },
     {
       "id": "option-2",
-      "text": "A page may use a single heading level throughout its content.",
-      "shortLabel": "One heading level",
-      "rationale": "Pages normally use several heading levels to express hierarchy; using one level throughout would remove that structure."
+      "text": "Heading appearance should be controlled with CSS.",
+      "shortLabel": "Style headings with CSS",
+      "rationale": "CSS can change a heading's visual size without changing its semantic level. Choosing `<h4>` solely for its appearance can still misrepresent the content hierarchy."
     },
     {
       "id": "option-3",
       "text": "`<h4>` is reserved for footers and sidebars.",
       "shortLabel": "Reserved for footers",
-      "rationale": "Heading levels are not reserved for particular page regions; they describe the depth of the content."
+      "rationale": "Heading levels are not reserved for particular page regions. They describe the depth of the content."
     },
     {
       "id": "option-4",
-      "text": "Headings should include visible numbers in their text.",
-      "shortLabel": "Numbered headings",
-      "rationale": "Visible numbers are optional; the heading level itself provides the structure for assistive technology."
+      "text": "Screen readers skip `<h4>` elements when `<h3>` is missing.",
+      "shortLabel": "Ignored by screen readers",
+      "rationale": "Screen readers still announce `<h4>` headings and include them in heading navigation even if `<h3>` is skipped."
     }
   ],
   "correctOptionId": "option-1",
-  "explanation": "Screen reader users navigate by heading levels, so a skipped level suggests missing structure. Choose the heading level that matches the content hierarchy and use CSS to change its visual size.",
+  "explanation": "Screen reader users navigate by heading levels, so choosing `<h4>` for visual size can skip levels and misrepresent the content hierarchy. Choose the heading level that matches the document structure and use CSS to control its appearance.",
   "references": [
     {
       "kind": "web",
@@ -45,6 +45,6 @@
   "provenance": "llm_assisted",
   "author": "Oxypteros",
   "reviewer": "Oxypteros",
-  "reviewedAt": "2026-11-27",
-  "sourceCheckedAt": "2026-11-27"
+  "reviewedAt": "2026-12-09",
+  "sourceCheckedAt": "2026-12-09"
 }

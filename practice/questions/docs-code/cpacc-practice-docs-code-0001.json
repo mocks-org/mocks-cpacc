@@ -30,11 +30,11 @@
     }
   ],
   "correctOptionId": "option-1",
-  "explanation": "An empty alt value (`alt=\"\"`) tells assistive technology that the image is decorative and can be skipped. If the alt attribute is omitted, some screen readers announce the file name. Text such as 'decorative divider' adds noise without adding meaning.",
+  "explanation": "An empty alt value (`alt=\"\"`) tells assistive technology that the image is decorative and can be skipped. If the alt attribute is omitted, some screen readers announce the file name. Text such as \"decorative divider\" adds noise without adding meaning.",
   "references": [
     {
       "kind": "web",
-      "title": "W3C WAI — Decorative Images",
+      "title": "W3C WAI - Decorative Images",
       "url": "https://www.w3.org/WAI/tutorials/images/decorative/"
     }
   ],
@@ -45,6 +45,6 @@
   "provenance": "authored",
   "author": "Oxypteros",
   "reviewer": "Oxypteros",
-  "reviewedAt": "2026-11-27",
-  "sourceCheckedAt": "2026-11-27"
+  "reviewedAt": "2026-12-09",
+  "sourceCheckedAt": "2026-12-09"
 }
