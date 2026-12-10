@@ -12,25 +12,25 @@
     },
     {
       "id": "option-2",
-      "text": "A personal medical issue that digital design does not need to consider.",
-      "shortLabel": "Not a design concern",
-      "rationale": "Design choices decide whether the worker can keep using the product while the wrist heals, so the situation is a design concern."
+      "text": "A short-term medical need managed with a splint and rest instead of accessibility support.",
+      "shortLabel": "Medical care only",
+      "rationale": "A splint and rest help the wrist heal, but the worker still needs accessible input options to keep working during recovery."
     },
     {
       "id": "option-3",
-      "text": "A situational limitation, because it depends on the worker's environment.",
+      "text": "A situational limitation, because the barrier only lasts while the worker recovers.",
       "shortLabel": "Situational limitation",
       "rationale": "A situational limitation comes from the environment, such as glare or noise, not from a temporary injury to the body."
     },
     {
       "id": "option-4",
-      "text": "A permanent disability, because it affects daily tasks.",
-      "shortLabel": "Permanent disability",
-      "rationale": "The injury is expected to heal, so it is temporary rather than permanent, even though the barrier is real."
+      "text": "An ergonomics issue solved by a supportive desk and wrist rest rather than digital design.",
+      "shortLabel": "Ergonomics issue",
+      "rationale": "An ergonomic desk or wrist rest improves comfort, but it cannot remove a mouse barrier if the software lacks alternative input support."
     }
   ],
   "correctOptionId": "option-1",
-  "explanation": "Temporary impairments, such as a broken wrist or an eye infection, can create the same barriers as permanent conditions. Flexible input methods—keyboard shortcuts, voice control, and switch access—help people with temporary, permanent, and situational limitations. A situational limitation comes from the environment, such as bright sunlight or a noisy room, rather than from the body.",
+  "explanation": "Temporary impairments, such as a broken wrist or an eye infection, can create the same barriers as permanent conditions. Flexible input methods, keyboard shortcuts, voice control, and switch access, help people with temporary, permanent, and situational limitations.",
   "references": [
     {
       "kind": "web",
@@ -45,6 +45,6 @@
   "provenance": "authored",
   "author": "Oxypteros",
   "reviewer": "Oxypteros",
-  "reviewedAt": "2026-11-27",
-  "sourceCheckedAt": "2026-11-27"
+  "reviewedAt": "2026-12-09",
+  "sourceCheckedAt": "2026-12-09"
 }

@@ -6,31 +6,31 @@
   "options": [
     {
       "id": "option-1",
-      "text": "Enable live captions and amplify remote audio into the room.",
+      "text": "Provide live captions and amplify remote audio in the room.",
       "shortLabel": "Captions and room audio",
-      "rationale": "Live captions give real-time text access, and room audio lets everyone follow remote speakers."
+      "rationale": "Live captions give real-time text access to both groups, and clear room audio lets everyone hear remote speakers."
     },
     {
       "id": "option-2",
-      "text": "Ask participants to wait for the chair to recognize them before speaking.",
-      "shortLabel": "Strict turn-taking",
-      "rationale": "Turn-taking helps order but does not make the spoken content available."
+      "text": "Use a surround-sound audio system throughout the room for clearer speech.",
+      "shortLabel": "Surround-sound audio",
+      "rationale": "Surround sound plays audio from multiple directions, which can add echo for hearing-aid users and offers no text access for Deaf attendees."
     },
     {
       "id": "option-3",
-      "text": "Record the meeting and share the captioned video afterward.",
-      "shortLabel": "Share a recording",
-      "rationale": "A recording is useful later but does not make the live discussion accessible."
+      "text": "Add a sign language interpreter on the remote video stream.",
+      "shortLabel": "Remote interpreter",
+      "rationale": "A remote-only interpreter leaves in-person Deaf attendees unsupported, and many hard-of-hearing participants rely on captions and audio rather than sign language."
     },
     {
       "id": "option-4",
-      "text": "Use a single microphone at the front of the room.",
-      "shortLabel": "One front microphone",
-      "rationale": "One front microphone may not pick up audience questions or remote audio clearly."
+      "text": "Share a captioned recording and full transcript once the meeting ends.",
+      "shortLabel": "Share captioned recording",
+      "rationale": "A captioned recording helps with review afterward, but it does not let Deaf or hard-of-hearing participants follow and contribute live."
     }
   ],
   "correctOptionId": "option-1",
-  "explanation": "Access has to work during the meeting. Live captions convert speech to text in real time, and the room sound system must carry remote participants so everyone can hear them. A recording shared later does not replace access during the meeting, and turn-taking alone does not make speech available to people who cannot hear it.",
+  "explanation": "Access must work during the live meeting for both in-person and remote attendees. Live captions provide real-time text for Deaf and hard-of-hearing participants who do not use sign language, and playing remote audio clearly in the room lets everyone follow remote speakers. Surround-sound speakers can muddy speech with echo and do not help people who cannot hear audio, a remote-only sign language interpreter leaves out in-person and non-signing attendees, and a captioned recording afterward excludes people from participating live.",
   "references": [
     {
       "kind": "web",
@@ -45,6 +45,6 @@
   "provenance": "authored",
   "author": "Oxypteros",
   "reviewer": "Oxypteros",
-  "reviewedAt": "2026-11-27",
-  "sourceCheckedAt": "2026-11-27"
+  "reviewedAt": "2026-12-10",
+  "sourceCheckedAt": "2026-12-10"
 }
