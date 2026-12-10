@@ -6,31 +6,31 @@
   "options": [
     {
       "id": "option-1",
-      "text": "View the chart in grayscale.",
+      "text": "View the chart in grayscale to check whether the states stay distinct.",
       "shortLabel": "View in grayscale",
-      "rationale": "Grayscale removes the color difference, so any status that becomes ambiguous was relying on color alone."
+      "rationale": "Grayscale removes hue differences, so any status that becomes ambiguous without sufficient lightness contrast, labels, or shapes was relying on color alone."
     },
     {
       "id": "option-2",
-      "text": "Check that the chart's labels have enough contrast against the background.",
-      "shortLabel": "Check label contrast",
-      "rationale": "Label contrast affects readability but does not show whether the red and green circles still convey status without color."
+      "text": "Check that the chart's labels and circles have enough contrast against the background.",
+      "shortLabel": "Check background contrast",
+      "rationale": "Contrast against the background helps visibility, but both circles can pass contrast checks and still look identical without color cues."
     },
     {
       "id": "option-3",
-      "text": "Ask several colleagues if the two colors are visible.",
-      "shortLabel": "Ask about visibility",
-      "rationale": "Visibility says nothing about whether the status is still identifiable without color."
+      "text": "Confirm the chart legend clearly explains what red and green mean.",
+      "shortLabel": "Check the color legend",
+      "rationale": "A legend explains the color code, but it does not help someone tell the red and green circles apart on the chart itself."
     },
     {
       "id": "option-4",
-      "text": "Run an HTML validator and confirm the chart markup is well formed.",
-      "shortLabel": "Validate the markup",
-      "rationale": "Valid markup can still use color as the only way to convey meaning."
+      "text": "Switch to dark mode and confirm both circles remain clearly visible.",
+      "shortLabel": "Check in dark mode",
+      "rationale": "Dark mode changes the theme colors, not whether pass and fail can be distinguished without relying on hue."
     }
   ],
   "correctOptionId": "option-1",
-  "explanation": "WCAG's use-of-color requirement says color must not be the only visual means of conveying information. Viewing the chart in grayscale is a quick check: if pass and fail become indistinguishable, add text, a pattern, or a shape. Contrast checks and markup validation do not test color dependence.",
+  "explanation": "WCAG's use-of-color requirement says color must not be the only visual means of conveying information. Viewing the chart in grayscale is a quick check. If pass and fail look the same, add text, a pattern, a shape, or at least a 3:1 lightness difference. Checking background contrast, adding a color-only legend, or testing dark mode does not verify color independence.",
   "references": [
     {
       "kind": "web",
@@ -45,6 +45,6 @@
   "provenance": "authored",
   "author": "Oxypteros",
   "reviewer": "Oxypteros",
-  "reviewedAt": "2026-11-27",
-  "sourceCheckedAt": "2026-11-27"
+  "reviewedAt": "2026-12-10",
+  "sourceCheckedAt": "2026-12-10"
 }

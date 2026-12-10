@@ -2,7 +2,7 @@
   "id": "cpacc-practice-testing-0001",
   "module": "testing",
   "type": "single",
-  "stem": "A team wants to verify that a modal dialog works for keyboard-only users. Which test is most useful?",
+  "stem": "A team wants to verify that a modal dialog is accessible. Which test is most useful?",
   "options": [
     {
       "id": "option-1",
@@ -12,25 +12,25 @@
     },
     {
       "id": "option-2",
-      "text": "Run an HTML validator and confirm that the dialog markup is well formed.",
-      "shortLabel": "Validate the markup",
-      "rationale": "Valid markup can still leave a dialog unusable if focus escapes or never reaches the dialog."
+      "text": "Verify that the dialog markup includes semantic heading tags such as `<h2>`.",
+      "shortLabel": "Check for headings",
+      "rationale": "A heading can label a dialog, but heading tags alone do not verify keyboard access or focus management—and dialogs can also be labeled with `aria-label`."
     },
     {
       "id": "option-3",
-      "text": "Check the dialog's background and text colors with a contrast checker.",
-      "shortLabel": "Check contrast",
-      "rationale": "Contrast affects readability but does not show whether keyboard focus is managed correctly."
+      "text": "Confirm that a screen reader reads the dialog's message text aloud.",
+      "shortLabel": "Read dialog text",
+      "rationale": "Hearing the message text does not prove that focus moves into the dialog, stays contained while it is open, or returns to the trigger on close."
     },
     {
       "id": "option-4",
-      "text": "Confirm that the dialog element has an `aria-label` attribute in the source code.",
-      "shortLabel": "Check the label",
-      "rationale": "A label helps announce the dialog but does not prove that keyboard users can enter, move within, or leave it."
+      "text": "Confirm in the source code that the dialog has `role=\"dialog\"` and `aria-label`.",
+      "shortLabel": "Check ARIA attributes",
+      "rationale": "Inspecting role and label attributes checks static markup, not whether keyboard and assistive-technology users can operate and leave the dialog."
     }
   ],
   "correctOptionId": "option-1",
-  "explanation": "Keyboard testing checks the full interaction: focus moves into the dialog, stays within it while it is open, and returns to the trigger when it closes. A validator, contrast check, or ARIA attribute check can pass while the dialog remains unusable by keyboard.",
+  "explanation": "Keyboard testing checks the core modal interaction: focus moves into the dialog, stays inside while it is open, and returns to the trigger when it closes. Checking for heading tags, confirming a screen reader can read the message text aloud, or inspecting `role` and `aria-label` in the source code can all pass while the dialog still traps or loses focus.",
   "references": [
     {
       "kind": "web",
@@ -45,6 +45,6 @@
   "provenance": "authored",
   "author": "Oxypteros",
   "reviewer": "Oxypteros",
-  "reviewedAt": "2026-11-27",
-  "sourceCheckedAt": "2026-11-27"
+  "reviewedAt": "2026-12-10",
+  "sourceCheckedAt": "2026-12-10"
 }
