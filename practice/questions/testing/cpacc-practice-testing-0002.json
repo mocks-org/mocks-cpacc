@@ -6,31 +6,31 @@
   "options": [
     {
       "id": "option-1",
-      "text": "Observe screen reader users on real tasks and note if they get stuck.",
-      "shortLabel": "Observe real users",
-      "rationale": "Watching people use the site on real tasks reveals problems that automated checks and source inspection miss."
+      "text": "Have regular screen reader users complete real tasks on the site.",
+      "shortLabel": "Screen reader user tasks",
+      "rationale": "Observing daily screen reader users on real user journeys reveals usability, focus, and navigation problems that automated checks and quick inspections miss."
     },
     {
       "id": "option-2",
-      "text": "Count how many images on the site have an alt attribute.",
-      "shortLabel": "Count alt attributes",
-      "rationale": "Counting attributes measures markup coverage, not whether the text alternatives are useful or the site is usable."
+      "text": "Run a screen reader simulator extension over the site's pages.",
+      "shortLabel": "Screen reader simulator",
+      "rationale": "Simulators approximate markup output but do not reproduce real screen reader behavior, keyboard commands, or interactive focus handling."
     },
     {
       "id": "option-3",
-      "text": "Run a screen reader over the home page and time how long it takes to read it.",
-      "shortLabel": "Time a page read",
-      "rationale": "Reading speed does not show whether users can find information, follow the reading order, or complete tasks."
+      "text": "Have a screen reader read the pages from top to bottom.",
+      "shortLabel": "Read pages straight",
+      "rationale": "Listening passively to pages does not show whether users can navigate by headings and landmarks or complete multi-step tasks."
     },
     {
       "id": "option-4",
-      "text": "Set the screen reader to its fastest speech rate and listen for errors.",
-      "shortLabel": "Listen at fast speed",
-      "rationale": "Listening at speed tests the reviewer's comprehension, not the experience of people who use screen readers daily."
+      "text": "Click through buttons with a mouse while a screen reader speaks.",
+      "shortLabel": "Mouse clicks with speech",
+      "rationale": "Clicking with a mouse tests spoken labels while hiding keyboard traps, missing focus indicators, and virtual-cursor navigation problems."
     }
   ],
   "correctOptionId": "option-1",
-  "explanation": "Watching people who use screen readers complete realistic tasks reveals problems that automated checks miss, including confusing reading order, unclear names, and unexpected focus changes. Counting alt attributes or timing a page read does not show whether the site is usable.",
+  "explanation": "Watching people who use screen readers complete realistic tasks reveals problems that automated checks miss, including confusing reading order, unclear names, and unexpected focus changes. Screen reader simulators, passive top-to-bottom home-page read-throughs, and mouse-driven checks do not show whether the site actually works in real use.",
   "references": [
     {
       "kind": "web",
@@ -45,6 +45,6 @@
   "provenance": "authored",
   "author": "Oxypteros",
   "reviewer": "Oxypteros",
-  "reviewedAt": "2026-11-27",
-  "sourceCheckedAt": "2026-11-27"
+  "reviewedAt": "2026-12-10",
+  "sourceCheckedAt": "2026-12-10"
 }

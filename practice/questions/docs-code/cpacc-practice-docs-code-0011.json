@@ -6,7 +6,7 @@
   "options": [
     {
       "id": "option-1",
-      "text": "Add the word 'required' to each label and set the `required` attribute.",
+      "text": "Add the word \"required\" to each label and set the `required` attribute.",
       "shortLabel": "Text and attribute",
       "rationale": "A visible word plus the required attribute conveys the requirement in text and in code, not by color alone."
     },
@@ -18,7 +18,7 @@
     },
     {
       "id": "option-3",
-      "text": "Add a placeholder that says 'required'.",
+      "text": "Add a placeholder that says \"(required)\".",
       "shortLabel": "Required placeholder",
       "rationale": "A placeholder disappears once the user types and is not a reliable label."
     },
@@ -30,7 +30,7 @@
     }
   ],
   "correctOptionId": "option-1",
-  "explanation": "Required status should be available in text and in markup. Put 'required' in the label (or provide an equivalent instruction) and set the `required` attribute so browsers and assistive technology expose the state. A red asterisk, a legend, a placeholder, or a brighter color does not give every reader the same information.",
+  "explanation": "Required status should be available in text and in markup. Put \"required\" in the label (or provide an equivalent instruction) and set the `required` attribute so browsers and assistive technology expose the state.",
   "references": [
     {
       "kind": "web",
@@ -45,6 +45,6 @@
   "provenance": "authored",
   "author": "Oxypteros",
   "reviewer": "Oxypteros",
-  "reviewedAt": "2026-11-27",
-  "sourceCheckedAt": "2026-11-27"
+  "reviewedAt": "2026-12-09",
+  "sourceCheckedAt": "2026-12-09"
 }

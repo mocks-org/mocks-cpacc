@@ -2,7 +2,7 @@
   "id": "cpacc-practice-docs-code-0008",
   "module": "docs-code",
   "type": "single",
-  "stem": "A checkout form asks for a first name, email address, and street address. Which change most helps browsers and password managers fill these fields correctly?",
+  "stem": "A checkout form asks for a first name, email address, and street address. Which change most reliably helps browsers and password managers fill these fields correctly?",
   "options": [
     {
       "id": "option-1",
@@ -12,25 +12,25 @@
     },
     {
       "id": "option-2",
-      "text": "Add a placeholder that repeats each field's label.",
-      "shortLabel": "Repeat the label",
-      "rationale": "A placeholder repeats the label visually but does not tell the browser what the field is for."
+      "text": "Add a `<label>` to each input using `for` and `id`.",
+      "shortLabel": "Programmatic labels",
+      "rationale": "A label names the field for users. It does not tell the browser what stored value to fill."
     },
     {
       "id": "option-3",
-      "text": "Set `autofocus` on the first field in the form.",
-      "shortLabel": "Autofocus the first field",
-      "rationale": "Autofocus moves the cursor to the start of the form; it does not identify any field's purpose."
+      "text": "Set `autocomplete=\"on\"` on the `<form>` element.",
+      "shortLabel": "Turn autocomplete on",
+      "rationale": "Turning autocomplete on allows suggestions. It does not identify any field's purpose."
     },
     {
       "id": "option-4",
-      "text": "Wrap the fields in a `<div>` with a descriptive class name.",
-      "shortLabel": "Descriptive class name",
-      "rationale": "A class name has no meaning to browsers or password managers."
+      "text": "Give each input a descriptive `name` attribute.",
+      "shortLabel": "Descriptive name attribute",
+      "rationale": "A name attribute is for submitting form data, not a reliable signal for browsers or password managers."
     }
   ],
   "correctOptionId": "option-1",
-  "explanation": "The `autocomplete` attribute declares what information a field expects. Tokens such as `given-name`, `email`, and `street-address` let browsers and password managers fill forms accurately. That supports people with cognitive or motor disabilities, who benefit most when a form can be completed with less typing. Placeholders, autofocus, and class names do not carry that meaning.",
+  "explanation": "The `autocomplete` attribute declares what information a field expects. Tokens such as `given-name`, `email`, and `street-address` let browsers and password managers fill forms accurately. Labels, `autocomplete=\"on\"`, and `name` attributes do not carry that meaning.",
   "references": [
     {
       "kind": "web",
@@ -45,6 +45,6 @@
   "provenance": "llm_assisted",
   "author": "Oxypteros",
   "reviewer": "Oxypteros",
-  "reviewedAt": "2026-11-27",
-  "sourceCheckedAt": "2026-11-27"
+  "reviewedAt": "2026-12-09",
+  "sourceCheckedAt": "2026-12-09"
 }

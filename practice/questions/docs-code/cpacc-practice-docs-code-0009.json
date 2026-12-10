@@ -2,7 +2,7 @@
   "id": "cpacc-practice-docs-code-0009",
   "module": "docs-code",
   "type": "single",
-  "stem": "A dialog's close control is a `<button>` containing only an inline SVG X icon. What is the best way to give the button an accessible name?",
+  "stem": "A dialog's close control is a `<button>` containing only an inline SVG `X` icon. What is the best way to give the button an accessible name?",
   "options": [
     {
       "id": "option-1",
@@ -14,7 +14,7 @@
       "id": "option-2",
       "text": "Add `alt=\"Close\"` to the icon.",
       "shortLabel": "Alt on the SVG",
-      "rationale": "alt applies to images, on an inline SVG icon it does not reliably name the button."
+      "rationale": "`alt` applies to images, on an inline SVG icon it does not reliably name the button."
     },
     {
       "id": "option-3",
@@ -26,7 +26,7 @@
       "id": "option-4",
       "text": "Add `aria-describedby=\"Close\"` to the button.",
       "shortLabel": "Described by close",
-      "rationale": "aria-describedby adds a description, not the name the control needs."
+      "rationale": "`aria-describedby` adds a description, not the name the control needs."
     }
   ],
   "correctOptionId": "option-1",
@@ -45,6 +45,6 @@
   "provenance": "authored",
   "author": "Oxypteros",
   "reviewer": "Oxypteros",
-  "reviewedAt": "2026-11-27",
-  "sourceCheckedAt": "2026-11-27"
+  "reviewedAt": "2026-12-09",
+  "sourceCheckedAt": "2026-12-09"
 }

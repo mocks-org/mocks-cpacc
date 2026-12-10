@@ -1,0 +1,38 @@
+{
+  "id": "cpacc-practice-testing-0011",
+  "module": "testing",
+  "type": "single",
+  "stem": "A web page that passes screen reader speech testing but fails refreshable braille display testing can still be considered accessible.",
+  "options": [
+    {
+      "id": "option-1",
+      "text": "False",
+      "shortLabel": "False",
+      "rationale": "Deaf-blind users and many blind braille readers rely on tactile braille rather than speech, and speech-only testing can miss issues such as audio-only cues, pronunciation hacks, or overly long labels."
+    },
+    {
+      "id": "option-2",
+      "text": "True",
+      "shortLabel": "True",
+      "rationale": "Passing screen reader speech output does not guarantee that braille output works cleanly or that users who cannot hear speech can access the page."
+    }
+  ],
+  "correctOptionId": "option-1",
+  "explanation": "Passing screen reader speech testing does not make a page accessible if refreshable braille display testing fails. People who are deaf-blind (and many blind users who read in braille) depend on tactile braille output rather than audio speech. Even though screen readers drive both modalities, speech-only tests can miss braille barriers such as audio-only cues, odd spacing or pronunciation workarounds, ASCII art, and verbose labels that crowd a small braille display.",
+  "references": [
+    {
+      "kind": "web",
+      "title": "W3C WAI — Perception: Hearing, Feeling, and Seeing",
+      "url": "https://www.w3.org/WAI/people-use-web/tools-techniques/perception/"
+    }
+  ],
+  "images": [],
+  "difficulty": 2,
+  "tags": ["braille", "screen-readers", "testing"],
+  "status": "published",
+  "provenance": "llm_assisted",
+  "author": "Oxypteros",
+  "reviewer": "Oxypteros",
+  "reviewedAt": "2026-12-10",
+  "sourceCheckedAt": "2026-12-10"
+}

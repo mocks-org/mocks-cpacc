@@ -24,22 +24,22 @@
     },
     {
       "id": "option-4",
-      "text": "Add a `mouseover` event so the menu opens on hover.",
-      "shortLabel": "Open on hover",
-      "rationale": "Hover-only interaction excludes keyboard and touch users and does not make the trigger operable."
+      "text": "Add `role=\"button\"` so assistive technologies identify the `<div>` as a button.",
+      "shortLabel": "Add a button role",
+      "rationale": "The button role exposes the element's purpose to assistive technologies, but does not make it focusable or provide native keyboard activation."
     }
   ],
   "correctOptionId": "option-1",
-  "explanation": "A native `<button>` is focusable, exposes a button role, and responds to Enter and Space by default. Adding `tabindex` alone makes an element focusable but does not give it a role or keyboard behavior; a `title` is not a reliable accessible name, and hover-only interaction excludes keyboard and touch users.",
+  "explanation": "A native `<button>` is focusable, exposes a button role, and responds to Enter and Space by default.",
   "references": [
     {
       "kind": "web",
-      "title": "W3C WAI — Developing for Web Accessibility",
+      "title": "W3C WAI - Developing for Web Accessibility",
       "url": "https://www.w3.org/WAI/tips/developing/"
     },
     {
       "kind": "web",
-      "title": "MDN — The Button element",
+      "title": "MDN - The Button element",
       "url": "https://developer.mozilla.org/en-US/docs/Web/HTML/Element/button"
     }
   ],
@@ -50,6 +50,6 @@
   "provenance": "authored",
   "author": "Oxypteros",
   "reviewer": "Oxypteros",
-  "reviewedAt": "2026-11-27",
-  "sourceCheckedAt": "2026-11-27"
+  "reviewedAt": "2026-12-09",
+  "sourceCheckedAt": "2026-12-09"
 }

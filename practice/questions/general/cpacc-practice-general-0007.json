@@ -2,7 +2,7 @@
   "id": "cpacc-practice-general-0007",
   "module": "general",
   "type": "single",
-  "stem": "A presenter shows a chart and says, \"As you can see, sales improved.\" What should the presenter do so the point is available to people who cannot see the chart?",
+  "stem": "A presenter shows a chart and says, \"As you can see here, the change is obvious.\" What should the presenter do so the point is available to people who cannot see the chart?",
   "options": [
     {
       "id": "option-1",
@@ -12,9 +12,9 @@
     },
     {
       "id": "option-2",
-      "text": "Speak more slowly and repeat the sentence.",
-      "shortLabel": "Repeat more slowly",
-      "rationale": "Repeating a visual reference does not add the information that was only shown on screen."
+      "text": "Turn on live captions during the presentation.",
+      "shortLabel": "Use live captions",
+      "rationale": "Captions transcribe spoken words for people who cannot hear, but they do not describe visual details shown on a chart."
     },
     {
       "id": "option-3",
@@ -45,6 +45,6 @@
   "provenance": "authored",
   "author": "Oxypteros",
   "reviewer": "Oxypteros",
-  "reviewedAt": "2026-11-27",
-  "sourceCheckedAt": "2026-11-27"
+  "reviewedAt": "2026-12-10",
+  "sourceCheckedAt": "2026-12-10"
 }

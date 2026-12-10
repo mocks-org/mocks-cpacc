@@ -1,0 +1,50 @@
+{
+  "id": "cpacc-practice-general-0011",
+  "module": "general",
+  "type": "single",
+  "stem": "In WCAG 2.2, which POUR principle does Success Criterion 3.2.6 (Consistent Help) fall under?",
+  "options": [
+    {
+      "id": "option-1",
+      "text": "Understandable",
+      "shortLabel": "Understandable",
+      "rationale": "Principle 3 (all `3.x.x` criteria) is Understandable, covering readable content and predictable behavior such as placing help in a consistent location."
+    },
+    {
+      "id": "option-2",
+      "text": "Perceivable",
+      "shortLabel": "Perceivable",
+      "rationale": "Principle 1 (`1.x.x`) is Perceivable, which covers presenting content so users can see, hear, or otherwise sense it."
+    },
+    {
+      "id": "option-3",
+      "text": "Operable",
+      "shortLabel": "Operable",
+      "rationale": "Principle 2 (`2.x.x`) is Operable, which covers keyboard access, timing, navigation, and pointer interaction."
+    },
+    {
+      "id": "option-4",
+      "text": "Robust",
+      "shortLabel": "Robust",
+      "rationale": "Principle 4 (`4.x.x`) is Robust, which covers compatibility with current and future browsers and assistive technologies."
+    }
+  ],
+  "correctOptionId": "option-1",
+  "explanation": "WCAG criteria are numbered by POUR principle: all `1.x.x` criteria belong to Perceivable, `2.x.x` to Operable, `3.x.x` to Understandable, and `4.x.x` to Robust. Consistent Help (`3.2.6`) sits under Understandable because keeping help options in a predictable place across pages makes a site easier to understand and use.",
+  "references": [
+    {
+      "kind": "web",
+      "title": "W3C WAI — Accessibility Principles",
+      "url": "https://www.w3.org/WAI/fundamentals/accessibility-principles/"
+    }
+  ],
+  "images": [],
+  "difficulty": 1,
+  "tags": ["wcag", "pour", "understandable"],
+  "status": "published",
+  "provenance": "llm_assisted",
+  "author": "Oxypteros",
+  "reviewer": "Oxypteros",
+  "reviewedAt": "2026-12-10",
+  "sourceCheckedAt": "2026-12-10"
+}

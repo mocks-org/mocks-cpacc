@@ -2,7 +2,7 @@
   "id": "cpacc-practice-docs-code-0006",
   "module": "docs-code",
   "type": "single",
-  "stem": "A news site's footer lists several links, including one labeled 'Click here' that opens the annual accessibility report. Which replacement link text is best?",
+  "stem": "A news site's footer lists several links, including one labeled \"Click here\" that opens the annual accessibility report. Which replacement link text is best?",
   "options": [
     {
       "id": "option-1",
@@ -12,7 +12,7 @@
     },
     {
       "id": "option-2",
-      "text": "Click here accessibility information",
+      "text": "Click here for accessibility information",
       "shortLabel": "Accessibility information",
       "rationale": "The text still does not say exactly what the link leads to."
     },
@@ -30,11 +30,11 @@
     }
   ],
   "correctOptionId": "option-1",
-  "explanation": "Link text should describe the destination or purpose, especially when screen reader users list links out of context. 'Accessibility report, 2026' names the document, 'Click here', 'Read more', and 'Download the file' do not identify what exactly the link opens.",
+  "explanation": "Link text should describe the destination or purpose, especially when screen reader users list links out of context. \"Accessibility report, 2026\" names the document, \"Click here\", \"Read more\", and \"Download the file\" do not identify what exactly the link opens.",
   "references": [
     {
       "kind": "web",
-      "title": "W3C WAI — Understanding Success Criterion 2.4.4: Link Purpose (In Context)",
+      "title": "W3C WAI - Understanding Success Criterion 2.4.4: Link Purpose (In Context)",
       "url": "https://www.w3.org/WAI/WCAG22/Understanding/link-purpose-in-context.html"
     }
   ],
@@ -45,6 +45,6 @@
   "provenance": "authored",
   "author": "Oxypteros",
   "reviewer": "Oxypteros",
-  "reviewedAt": "2026-11-27",
-  "sourceCheckedAt": "2026-11-27"
+  "reviewedAt": "2026-12-09",
+  "sourceCheckedAt": "2026-12-09"
 }

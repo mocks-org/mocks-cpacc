@@ -1,0 +1,50 @@
+{
+  "id": "cpacc-practice-testing-0010",
+  "module": "testing",
+  "type": "single",
+  "stem": "An automated accessibility scan reports zero errors on a new product page. Which issue still requires human testing to catch?",
+  "options": [
+    {
+      "id": "option-1",
+      "text": "Whether an image's `alt` text conveys its meaning in context.",
+      "shortLabel": "Accurate alt meaning",
+      "rationale": "Automated tools cannot judge whether an `alt` description actually matches the image and its purpose on the page."
+    },
+    {
+      "id": "option-2",
+      "text": "Whether any `<img>` element is missing an `alt` attribute altogether.",
+      "shortLabel": "Missing alt attribute",
+      "rationale": "Automated scanners reliably flag `<img>` elements that omit the `alt` attribute completely."
+    },
+    {
+      "id": "option-3",
+      "text": "Whether a linked image (`<a><img></a>`) has empty `alt=\"\"` and no link text.",
+      "shortLabel": "Empty linked image",
+      "rationale": "Automated tools flag links whose only content is an image with empty `alt=\"\"`, because the link ends up with no accessible name."
+    },
+    {
+      "id": "option-4",
+      "text": "Whether an `<input type=\"image\">` or `<svg role=\"img\">` lacks an accessible name.",
+      "shortLabel": "Unnamed image control or SVG",
+      "rationale": "Automated scanners reliably catch image inputs missing `alt` and SVG `img` elements missing an accessible name."
+    }
+  ],
+  "correctOptionId": "option-1",
+  "explanation": "Automated evaluation tools reliably catch missing or empty text alternatives in the markup. However, automated scanners cannot judge meaning in context, so human testing is still needed to verify whether `alt` text accurately describes what an image conveys.",
+  "references": [
+    {
+      "kind": "web",
+      "title": "W3C WAI — Selecting Web Accessibility Evaluation Tools",
+      "url": "https://www.w3.org/WAI/test-evaluate/tools/selecting/"
+    }
+  ],
+  "images": [],
+  "difficulty": 1,
+  "tags": ["automated-testing", "manual-testing", "alt-text"],
+  "status": "published",
+  "provenance": "llm_assisted",
+  "author": "Oxypteros",
+  "reviewer": "Oxypteros",
+  "reviewedAt": "2026-12-10",
+  "sourceCheckedAt": "2026-12-10"
+}
